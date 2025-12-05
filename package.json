@@ -1,0 +1,30 @@
+{
+  "name": "discord-mirror-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord Mirror Modern dengan fitur lengkap",
+  "main": "miror.js",
+  "scripts": {
+    "start": "node miror.js",
+    "dev": "nodemon miror.js"
+  },
+  "keywords": [
+    "discord",
+    "mirror",
+    "bot",
+    "webhook"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.5",
+    "discord.js": "^14.14.1",
+    "ws": "^8.18.3",
+    "sharp": "^0.33.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=16.11.0"
+  }
+}
